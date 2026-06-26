@@ -47,5 +47,3 @@ Content Elements
     Links (.class-content a):
     Links are stripped of their default blue underlines (text-decoration: none) and styled black. When hovered, the color smoothly shifts to a warm brown (rgb(110, 75, 10)).
 
-
-Gemini is AI and can make mistakes.
