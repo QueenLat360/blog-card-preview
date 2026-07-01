@@ -1,6 +1,6 @@
 
 
-The HTML file establishes the semantic layout of your webpage.
+The HTML file establishes the semantic layout of the webpage.
 
     <main> and <article class="card">: The <main> tag holds the primary content of the page. Inside it, <article> defines a self-contained, reusable piece of content (the preview card).
 
@@ -45,5 +45,5 @@ Content Elements
     The main imagery is handled here. The author's profile picture is targeted with .avatar, which uses border-radius: 50% to turn a square image into a perfect circle, and forces a size of 42px by 42px.
 
     Links (.class-content a):
-    Links are stripped of their default blue underlines (text-decoration: none) and styled black. When hovered, the color smoothly shifts to a warm brown (rgb(110, 75, 10)).
+    Links are stripped of their default blue underlines (text-decoration: none) and styled black. When hovered, the colorchangessmoothly shifts to a warm brown (rgb(110, 75, 10)).
 
